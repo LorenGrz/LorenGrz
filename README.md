@@ -41,21 +41,21 @@ Los mismos cinco que en el [portfolio](https://lorengrz.github.io/#projects) y e
 
 ### Prioria
 
-App Android que intercepta notificaciones, las prioriza con un agente de IA y anuncia por voz las críticas. Backend 100% serverless en AWS.
+App Android que filtra el ruido de las notificaciones: un agente de IA decide cuáles importan y las anuncia por voz.
 
-- Agente con Strands Agents SDK y Amazon Bedrock que asigna prioridad a cada notificación según reglas y preferencias del usuario, y aprende del feedback explícito
-- Backend serverless con AWS Lambda, API Gateway, Cognito, DynamoDB y SQS, definido como infraestructura como código con AWS SAM
+- Resuelve la sobrecarga de notificaciones: un agente de IA detecta lo urgente y lo lee en voz alta, sin necesidad de mirar el teléfono
+- Aprende de cada respuesta del usuario (feedback positivo o negativo y conversación con el agente) para priorizar mejor con el tiempo
 
-`React Native` `Expo` `TypeScript` `Amazon Bedrock` `Strands Agents` `AWS Lambda` `DynamoDB` `AWS SAM`
+`React Native` `Expo` `TypeScript` `AWS serverless (Lambda, Bedrock, DynamoDB, Cognito, SQS, Polly, SAM)` `Strands Agents`
 
 [landing ↗](https://lorengrz.github.io/landing-prioria/) · [código](https://github.com/LorenGrz/Prioria)
 
 ### StudyQuest
 
-Plataforma de estudio colaborativo con matchmaking en tiempo real y quizzes generados por IA a partir de apuntes y PDFs. En producción en AWS.
+Plataforma de estudio colaborativo que convierte apuntes en quizzes con IA y permite competir en tiempo real.
 
-- Generación de quizzes con LLMs a partir de PDF y DOCX: conversión a Markdown con un microservicio Python (MarkItDown) y proveedor de IA intercambiable (Amazon Bedrock por defecto, Google Gemini como alternativa)
-- Persistencia híbrida: PostgreSQL con TypeORM para metadatos y resultados, DynamoDB con TTL para el contenido de los quizzes y S3 con URLs prefirmadas para archivos
+- Convierte apuntes y PDFs en quizzes jugables en minutos, ahorrando el armado manual de material de práctica
+- Estudio en grupo en tiempo real: matchmaking, salas y chat para practicar con otros estudiantes
 
 `React` `TypeScript` `Node.js/NestJS` `Socket.IO` `Amazon Bedrock` `PostgreSQL` `DynamoDB` `AWS S3` `AWS Lightsail` `Docker Compose`
 
@@ -63,10 +63,10 @@ Plataforma de estudio colaborativo con matchmaking en tiempo real y quizzes gene
 
 ### OpenRuleta
 
-Toolkit de sorteo para eventos: formulario público de inscripción y rueda de ganadores para el operador, sobre Supabase.
+Sorteos para eventos sin fricción: los asistentes se inscriben desde el celular y el operador sortea en pantalla grande.
 
-- Usado en vivo en Data Saturday LATAM Argentina 2026 con ~300 inscripciones simultáneas desde el celular, sobre el plan gratuito de Supabase
-- Seguridad con Row Level Security: la app pública solo puede insertar; la rueda del operador usa la service key detrás de HTTP Basic Auth
+- Presentado y operado en vivo en KCD, Ekoparty y Data Saturday LATAM Argentina 2026 (en este último, ~300 inscripciones simultáneas desde el celular)
+- Costo cero de infraestructura: todo corre sobre el plan gratuito de Supabase
 
 `Next.js` `React` `TypeScript` `Supabase` `PostgreSQL` `Tailwind CSS` `pnpm workspaces`
 
@@ -74,10 +74,10 @@ Toolkit de sorteo para eventos: formulario público de inscripción y rueda de g
 
 ### FraudDetector
 
-Detección de fraude bancario sobre 100k+ transacciones con consenso de 3 modelos de ML no supervisado y dashboard interactivo.
+Detección de fraude bancario sobre 100k+ transacciones con consenso de 3 modelos de ML y dashboard interactivo.
 
-- Ensemble de Isolation Forest, LOF y K-Means: un cliente se marca como riesgo solo si al menos 2 modelos coinciden (~35% menos falsos positivos que un modelo único)
-- API REST con FastAPI: 110–150 ms por análisis de cliente y 40–60 ms por transacción
+- Reduce ~35% las falsas alarmas frente a un modelo único: un cliente se marca como riesgo solo si al menos 2 de 3 modelos coinciden
+- Respuestas en 40–150 ms por análisis, aptas para revisar casos en el momento
 
 `Python` `FastAPI` `scikit-learn` `SQLAlchemy` `SQLite` `Plotly`
 
@@ -87,8 +87,8 @@ Detección de fraude bancario sobre 100k+ transacciones con consenso de 3 modelo
 
 Sistema de reserva y alquiler de libros full-stack, proyecto académico grupal (UNSAM).
 
-- Persistencia políglota con PostgreSQL, MongoDB y Redis detrás de un backend Kotlin + Spring Boot
-- Autenticación JWT con cookies HttpOnly y SameSite=None para sesiones cross-origin
+- Trabajo en equipo con flujo de pull requests y revisiones de código, como en un equipo profesional
+- Cada tipo de dato en la base que mejor le sirve (relacional, documentos y caché) para que la app responda rápido
 
 `React` `TypeScript` `Kotlin` `Spring Boot` `PostgreSQL` `MongoDB` `Redis` `Docker Compose`
 
