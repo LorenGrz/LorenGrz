@@ -46,7 +46,7 @@ App Android que filtra el ruido de las notificaciones: un agente de IA decide cu
 - Resuelve la sobrecarga de notificaciones: un agente de IA detecta lo urgente y lo lee en voz alta, sin necesidad de mirar el teléfono
 - Aprende de cada respuesta del usuario (feedback positivo o negativo y conversación con el agente) para priorizar mejor con el tiempo
 
-`React Native` `Expo` `TypeScript` `AWS serverless (Lambda, Bedrock, DynamoDB, Cognito, SQS, Polly, SAM)` `Strands Agents`
+`React Native` `Expo` `TypeScript` `AWS suite` `Strands Agents`
 
 [landing ↗](https://lorengrz.github.io/landing-prioria/) · [código](https://github.com/LorenGrz/Prioria)
 
@@ -57,7 +57,7 @@ Plataforma de estudio colaborativo que convierte apuntes en quizzes con IA y per
 - Convierte apuntes y PDFs en quizzes jugables en minutos, ahorrando el armado manual de material de práctica
 - Estudio en grupo en tiempo real: matchmaking, salas y chat para practicar con otros estudiantes
 
-`React` `TypeScript` `Node.js/NestJS` `Socket.IO` `Amazon Bedrock` `PostgreSQL` `DynamoDB` `AWS S3` `AWS Lightsail` `Docker Compose`
+`React` `TypeScript` `Node.js/NestJS` `Socket.IO` `Amazon Bedrock` `PostgreSQL` `DynamoDB` `AWS S3` `AWS Lightsail` `Docker`
 
 [landing ↗](https://lorengrz.github.io/landing-studyquest/) · [código](https://github.com/LorenGrz/StudyQuest)
 
@@ -82,17 +82,6 @@ Detección de fraude bancario sobre 100k+ transacciones con consenso de 3 modelo
 `Python` `FastAPI` `scikit-learn` `SQLAlchemy` `SQLite` `Plotly`
 
 [landing ↗](https://lorengrz.github.io/landing-frauddetector/) · [código](https://github.com/LorenGrz/FraudDetector)
-
-### BookLibre
-
-Sistema de reserva y alquiler de libros full-stack, proyecto académico grupal (UNSAM).
-
-- Trabajo en equipo con flujo de pull requests y revisiones de código, como en un equipo profesional
-- Cada tipo de dato en la base que mejor le sirve (relacional, documentos y caché) para que la app responda rápido
-
-`React` `TypeScript` `Kotlin` `Spring Boot` `PostgreSQL` `MongoDB` `Redis` `Docker Compose`
-
-[landing ↗](https://lorengrz.github.io/landing-booklibre/) · [código](https://github.com/LorenGrz/BookLibre)
 
 <!-- PROJECTS:END -->
 
