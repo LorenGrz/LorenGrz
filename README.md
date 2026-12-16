@@ -5,7 +5,6 @@
 <p align="center">
   <a href="https://lorengrz.github.io/"><img src="https://img.shields.io/badge/Portfolio-lorengrz.github.io-f97316?style=flat-square&labelColor=14171d" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/lorenzo-graizzaro"><img src="https://img.shields.io/badge/LinkedIn-lorenzo--graizzaro-ececea?style=flat-square&logo=linkedin&logoColor=f97316&labelColor=14171d" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/LorenGrz/"><img src="https://img.shields.io/badge/LeetCode-LorenGrz-ececea?style=flat-square&logo=leetcode&logoColor=f97316&labelColor=14171d" alt="LeetCode" /></a>
   <a href="mailto:lorenzograizzaro55@gmail.com"><img src="https://img.shields.io/badge/Email-lorenzograizzaro55%40gmail.com-ececea?style=flat-square&logo=gmail&logoColor=f97316&labelColor=14171d" alt="Email" /></a>
   <a href="https://lorengrz.github.io/Lorenzo-Graizzaro-CV-ES.pdf"><img src="https://img.shields.io/badge/CV-ES-22c55e?style=flat-square&labelColor=14171d" alt="CV en español" /></a>
   <a href="https://lorengrz.github.io/Lorenzo-Graizzaro-CV-EN.pdf"><img src="https://img.shields.io/badge/CV-EN-22c55e?style=flat-square&labelColor=14171d" alt="CV in English" /></a>
@@ -16,7 +15,7 @@
 Software Developer y AI Engineer en Buenos Aires. Construyo aplicaciones con IA integrada en su flujo: agentes con **Amazon Bedrock** y **Strands Agents**, generación con LLMs, RAG y servidores MCP. Defino la arquitectura con criterio propio y armo mis propios entornos agénticos (Claude Code con subagentes) para gestionar el contexto.
 
 - 🎓 Técnico en Programación Informática (UNSAM, 2026), cursando la **Licenciatura en Desarrollo de Software**.
-- 🧑‍🏫 Ayudante de cátedra en Algoritmos 3 y PHM (UNSAM).
+- 🧑‍🏫 Instructor universitario en Algoritmos 3 y PHM (UNSAM).
 - 💼 Freelance: aplicaciones a medida con IA y automatizaciones como parte del proceso.
 - 🟢 Disponible para nuevas oportunidades: presencial, híbrido o remoto.
 
@@ -85,6 +84,12 @@ Detección de fraude bancario sobre 100k+ transacciones con consenso de 3 modelo
 
 <!-- PROJECTS:END -->
 
+## Juegos
+
+- **[Anotador de truco](https://lorengrz.github.io/landing-anotadortruco/)**: anota partidas de truco con fósforos, a 15 o a 30, y funciona sin conexión. [código](https://github.com/LorenGrz/AnotadorTruco)
+- **[ImpostorGame](https://lorengrz.github.io/landing-impostorgame/)**: el juego del impostor pasando un solo celular. [código](https://github.com/LorenGrz/ImpostorGame)
+- **[MecanografiaGame](https://lorengrz.github.io/landing-mecanografiagame/)**: entrenador de mecanografía para el teclado US-International. [código](https://github.com/LorenGrz/MecanografiaGame)
+
 ## Stack
 
 <p>
@@ -94,7 +99,6 @@ Detección de fraude bancario sobre 100k+ transacciones con consenso de 3 modelo
   <br />
   <img src="https://img.shields.io/badge/React%2FNext.js-14171d?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React/Next.js" />
   <img src="https://img.shields.io/badge/React_Native-14171d?style=for-the-badge&logo=expo&logoColor=ececea" alt="React Native" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-14171d?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
   <br />
   <img src="https://img.shields.io/badge/Node.js%2FNestJS-14171d?style=for-the-badge&logo=nestjs&logoColor=E0234E" alt="Node.js/NestJS" />
   <img src="https://img.shields.io/badge/FastAPI-14171d?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI" />
