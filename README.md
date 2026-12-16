@@ -14,6 +14,7 @@
 
 Software Developer y AI Engineer en Buenos Aires. Construyo aplicaciones con IA integrada en su flujo: agentes con **Amazon Bedrock** y **Strands Agents**, generación con LLMs, RAG y servidores MCP. Defino la arquitectura con criterio propio y armo mis propios entornos agénticos (Claude Code con subagentes) para gestionar el contexto.
 
+- 🏢 Full Stack Developer y AI Engineer en Reino Homecenter: chatbot, aplicaciones internas y skills, MCP y RAG para sus agentes.
 - 🎓 Técnico en Programación Informática (UNSAM, 2026), cursando la **Licenciatura en Desarrollo de Software**.
 - 🧑‍🏫 Instructor universitario en Algoritmos 3 y PHM (UNSAM).
 - 💼 Freelance: aplicaciones a medida con IA y automatizaciones como parte del proceso.
