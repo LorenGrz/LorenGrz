@@ -47,7 +47,7 @@ App Android que filtra el ruido de las notificaciones: un agente de IA decide cu
 
 `React Native` `Expo` `TypeScript` `AWS suite` `Strands Agents`
 
-[landing ↗](https://lorengrz.github.io/landing-prioria/) · [código](https://github.com/LorenGrz/Prioria)
+[landing ↗](https://lorengrz.github.io/landing-prioria/)
 
 ### StudyQuest
 

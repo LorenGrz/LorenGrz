@@ -20,8 +20,10 @@ async function exists(url) {
 }
 
 async function renderProject(project) {
-  const links = [`[código](${project.url})`];
-  if (await exists(landingUrl(project.name))) links.unshift(`[landing ↗](${landingUrl(project.name)})`);
+  // url is the repo (absent when it is private); demo is the landing, else the guessed one if it exists.
+  const links = project.url ? [`[código](${project.url})`] : [];
+  const landing = project.demo ?? ((await exists(landingUrl(project.name))) ? landingUrl(project.name) : null);
+  if (landing) links.unshift(`[landing ↗](${landing})`);
 
   // Same naming rule as the portfolio: always "Node.js/NestJS", never "NestJS" alone.
   const tags = project.keywords.map((k) => `\`${k === "NestJS" ? "Node.js/NestJS" : k}\``).join(" ");
