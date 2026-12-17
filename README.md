@@ -87,10 +87,13 @@ Detección de fraude bancario sobre 100k+ transacciones con consenso de 3 modelo
 
 ## Juegos
 
-- **[CuboTimer](https://lorengrz.github.io/landing-cubotimer/)**: timer de cubo Rubik de 2x2 a 7x7 con scramble, caras del cubo y promedios ao5, ao12 y ao100. [código](https://github.com/LorenGrz/CuboTimer)
 - **[Anotador de truco](https://lorengrz.github.io/landing-anotadortruco/)**: anota partidas de truco con fósforos, a 15 o a 30, y funciona sin conexión. [código](https://github.com/LorenGrz/AnotadorTruco)
 - **[ImpostorGame](https://lorengrz.github.io/landing-impostorgame/)**: el juego del impostor pasando un solo celular. [código](https://github.com/LorenGrz/ImpostorGame)
 - **[MecanografiaGame](https://lorengrz.github.io/landing-mecanografiagame/)**: entrenador de mecanografía para el teclado US-International. [código](https://github.com/LorenGrz/MecanografiaGame)
+
+## Apps
+
+- **[CuboTimer](https://lorengrz.github.io/landing-cubotimer/)**: timer de cubo Rubik de 2x2 a 7x7 con scramble, caras del cubo y promedios ao5, ao12 y ao100. [código](https://github.com/LorenGrz/CuboTimer)
 
 ## Stack
 
